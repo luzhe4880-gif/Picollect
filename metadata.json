@@ -1,0 +1,6 @@
+{
+  "name": "拾光图集 · Atelier Folio",
+  "description": "简洁高级的卡片式图标与视觉图片收集、命名与动态预览画廊工具。",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
